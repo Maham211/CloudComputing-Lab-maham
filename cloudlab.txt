@@ -1,0 +1,3 @@
+Cloud computing allows users to access servers, storage, and applications through the internet.
+It provides flexible resources according to user needs.
+It saves time and cost by reducing the need to purchase physical hardware.
