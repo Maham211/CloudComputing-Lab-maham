@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Computing Lab</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #142d4e;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background: #2463a5;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: white;
+        }
+
+        .hero h2 {
+            color: #142d4e;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        .container h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #142d4e;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #00000015;
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #2463a5;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+        footer {
+            background: #142d4e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Cloud Computing Lab</h1>
+        <p>Welcome to My Cloud Computing Learning Website</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Cloud Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Explore the World of Cloud Computing</h2>
+        <p>
+            Cloud Computing allows users to access servers,
+            storage, databases and applications through the internet.
+            It makes computing easier, faster and more flexible.
+        </p>
+    </section>
+
+    <section class="container" id="about">
+        <h2>About Cloud Computing</h2>
+        <p style="text-align:center; line-height:1.8;">
+            Cloud Computing provides computing resources over the internet.
+            Users can store data, run applications and access services
+            without maintaining their own physical servers.
+        </p>
+    </section>
+
+    <section class="container" id="services">
+        <h2>Cloud Computing Services</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>IaaS</h3>
+                <p>
+                    Infrastructure as a Service provides virtual
+                    machines, storage and networking resources.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>PaaS</h3>
+                <p>
+                    Platform as a Service provides tools and
+                    environments for developing applications.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>SaaS</h3>
+                <p>
+                    Software as a Service allows users to access
+                    software through the internet.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>Cloud Computing Lab | Created by Maham Asif</p>
+        <p>Learning Today, Building Tomorrow!</p>
+    </footer>
+
+</body>
+</html>
